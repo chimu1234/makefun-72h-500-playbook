@@ -1,0 +1,7 @@
+$0 to $500 in 72h: fix bugs on Upwork.
+H0-4: Upwork profile: 'One bug fixed, $100, pay only when the test passes.' Apply to 20 'bug fix' jobs from indie SaaS founders whose checkout or login is broken. Message: 'Your checkout bug loses sales every hour. I fix it today for $100, pay only when the test passes. Send the error log.'
+H4-28: Fix 1-2 ($200). Ship a screen recording of the passing test. Buyer pays on Upwork on delivery.
+H28-52: Fix 3-4 ($200). Same message, same $100, same proof.
+H52-68: Fix 5 ($100).
+H68-72: Collect $500. Ask each buyer: 'One-line review? Your next bug jumps my queue.'
+Total: 5x$100=$500, 72h, $0 spent.
